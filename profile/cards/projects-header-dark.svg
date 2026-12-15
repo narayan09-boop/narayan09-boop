@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="64" viewBox="0 0 1280 64" fill="none" role="img">
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAW0ABAAAAAACwQAAAVaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiwbHhxaBmA/U1RBVF4AbBEIColEh3kLKAABNgIkA0wEIAWEPgcgDAcb+QgjEaaTcwSyvzowD40Xb2Eoy+BqMRaDui2bMwSxTKlPC+8+E2f0P0nm1/oweP7zr7qv/u8+PVVjaAX3ZF5FULZBRMZEtI7lABjMq7KU2qQjZ9yBF8T9JP2g3/0k9T+Af3yI3PSCRUoQWowsochofsjWQcLPH0t+lwHaAXR0xkfvIv9FFd7WlEHD4QSKq2ijA9msaDyQoontWZvRhVyh8+cXI4AnACAIXghofjcq4+M1kUQijc2dg7iwAf4LOJEWUo+6P3blvI2r8QZksL8jFv3LLETMlJVrFqzEJSlqu+AqO1Hyxjqw1VTZ39qiRsNUoON8mU2+1IICDzJH4dL2euA6sWyy/vy7QvTvSWYscvJ/CipZvQBicSAILhQQiAUkorYsWbpRgGUb560UH4RkgnFiISjxBUAAC1Biy35QlwE1V5XZIDfx7kQtzkRasc3UUf3xxUIRSxqFzGMxy1jLpv+CWFLXsFC0hvW/wXxwyyYnHHPYoYSsKAiS+BjUAJIs6yRkB8gXCJ17M6JsN9gde8bF5rODRJkQ73AdqP29Q72DswL8PQMCPCeNmgy5MTL06VGJ1E/djClKiw5xX5k85iJ69OJ+8yBoew7GpJvJYuxTekZyyO4FSUE9tttGO4nnco4ZOzHmkcy4MMHLWFqMuCBOsUBTUkZ29vNSBvRubuE+YZLDYFIpeE6O16MmaXoSU/SwAdAHo3ovoebBTB9Em8PbmLHTmcWqJ8/GC4M4faRp68aOuxYpHytu0V6jJiSJIZd0R1ruZcqo94S9Q4CZl3jKErOQrJqndHsKtx8p0HjcNEmmHpU6T5rl8VMKK0bn/KUvMzZw95L9rrZphCKbWrmnouRSZRHKpGhPdo9cbWqzKIY1TQHvsp5VzoYysli8K68oJ/8JMLG9zbjZZGuTM2U8IjTUaXQTfYtuCg4lZdw0USXJIlYQlWplFWLAFXA2yInMJaVGciIpNZhL0MAALaoy72Uw60q/2GlPZq80g0pDkEXUIRaKcwN31m/Cm0xIxuduxpsTfONMD/HD9UCJz0/vwa5XKgY5KFNRqREtoUoNVpgyVAxoKSo1zkKSGoTgEliVaqopA/UK0B2ldifmMuXWVtNmMlcnLapkyIm3Br9XQZpolqoqkIH6hwYd6ZqmsFioFdJCdX2rIYmOQgSzugqyoBFEq8TJAQJaj3Kzy6pTU15c4/lI/cRcNt8gNaZLTLwNtPZfVnrJ0/TkiR08H42fVMAVmlVW0MgRC1iMtXjtWnrtHXyHQdauwCC7qavTYqSNBMmsqIRMYngyS08nWLOJPz9xnzXzdOaHI/Q28GRgfvL6y8uPWbkb5rXpwpX/DIqSMckxUfGYEf8D3QNa6G/AbkF0TLKF20P/lPrwubZrBeux5Tf+kEbGcJIsKro/Lq4/OqoPlYwTcOLvM17oAJgEKsPyaEcRQBXbR9LW13N8Kr+6LOsjwMsHp460D39x79PPKhlqqvUacKIAEPgdcQ9PWI/ZAyELBqyTTDeDdSWfSVBpbxLMjK6BRUta6IULsOEnAbxDgAAO4OI0TjnEonOXYRQLsT2Ay/wY5UIkr+QKb+7ILSo5KLfJZLHcQTidMifpxOsJeBK8weaRFJ89un7PvmhgB3e0Wdp5vZbWJpva0dTQ2Mt39FLdlqb2HlFHe0cedjT0tVq6VY7unqazz0oszi8uKsLHE107iQsRB6uGT9VIXzxbucT5jI7Ooe43uqmSwrKYqFiBYxWUT5J2dzQ7bNiTUF9vY0c3iGTyROPkzp7qgoKGptOJfdZ827dvVyBhpwXvbWe5ZM79dxQD4DT+lPyfO2TPBwA=) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAR8ABAAAAAACKwAAAQiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVEwAXBEICoYMhRILGgABNgIkAzAEIAWEJgcgDAcbAAdRVFHKyH4eZGeZU2IiykAbDC7/fXLyRU6oMyh7HyPsxEPPGu3PrJyYASHiSbxdwqtHq2SxkCARkmhIJB5NLIrI/p9O/Sc7dAoAGinECqGBWA6gnLI8lmDq1pGmvE4dNqRhqc5tnWLomZTEqay7qegBxoAbABbdfQBr/i+nN6YdYGuKZxzNiffTo8bEtSygyLIxJuDCMCoMA+slGABkkLt3EC9wbJm6KYFOQCqEQqhUQos2IdBuUju0YdPqLpQqoQEC7ZbhISYerT3iphNQCcj0MnfkXRV5KncA27P+sY8qpkDSxtcMQ7etA3DZLLr4+/8D9h8KySx06XmSy/IbZhUJoVViEIEliBP7QzTCwaPuGOoRBnEVQkYvQCAh6rxL7gD5HiQKDOIIDOLaAnRrlWqzvPwiUugGTSYp84rmtWeeeuieuwkMhICn9IBOMKqI/CRWa95OEE4QMkDjs4hNna24srayubJRWlfuZj99Qiifn8mC6/GzjdkLGCMLp4v8gAnuIygfpFcbZ0X5h7FGPZJP+oiDUQWXAYZtjGs3TFh4KmP6IhJIQd4yssaYDSTEerACCIlPufGQI/fldZIPhbRpl506Q92Opo23lnnUMGZrW9HqPzqcBK5g40I2MoDgSEwwREKUfYvyShYGMF1WRoU0w64ZdnbYmeuM5Y4jhPVUlFCo7qkL6vsqRUJ0Slh7fCBB4oPaIdc0Ox3rcj81H6idyLvDHzkaFI1Fjyuoo926uc5hm053OtzwD8HWS/q2Sq8s/KQthG8/GwBxKRXQDLlmbs4wHQPUgp/R07cgvy+m6qxxU+tXKXPam5o9WH357Sjcfvl76aY73rTr7pTEsaUemtOPm73s4Fywr0Fh1LAao0JuUrNqEzh4e+GuDXNwN+tmf9wtuNKlDSuUS1oTNJZO2vkaquu05T9PInvf1cE8ny2zlxuXlteCu36eLb7FmTsdeNHHEyc621v1VJm7wra6shkzRSC0YTKuVd9N33189vh9+n3RqO+lQZznvenpecNLrmNDLsNFrWO3asBi03hY1ELI5aXl3pKcs2rtt1JO8RIeP7jC2vaP7n/+NdZ0pbV4LdQSBF/SlzsmqP81dSB+oDN3sBg4hW/DFLwGO+BZWPxOgEcCnS5qdVW9126FRIdTClG24a4XlThMeidOre6KC8tdF5eWcYkr4yhRbYletaDTsLjW6q64R6f236gXxqKkOLeEJTS3mDAvI7+woBDaMj/ajAy3sISsNUkJSVIzkmJ8DPwyssKSErqpyKgoKVd6uzWiuxC1j2q2maTqEy1O5fvnz0pKOZR5S6ibiiIC3XY7sL+KG4JNGS0U4eddC6blslBIUgb6VgIhNFpK1gg5uaAwWkiOh4xXUpyc1yp/IyfE4WvXjAoIyTejuXbuWQA=) format('woff2');}
+    .t-reg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 400; }
+    .t-bold { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; }
+    
+    .ph-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: phPop 12s cubic-bezier(0.34, 1.56, 0.64, 1) infinite both;
+    }
+    @keyframes phPop {
+      0% { opacity: 0.12; transform: scale(0.4); }
+      9% { opacity: 1; transform: scale(1.18); }
+      14%, 82% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0.12; transform: scale(0.4); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .rm-show { opacity: 1 !important; transform: none !important; }
+      .rm-hide { opacity: 0 !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="63" rx="14" fill="#140A0B" stroke="#2E1A1C" />
+  
+    
+    <rect x="28" y="26" width="10" height="10" rx="2.5" fill="#E1141A" />
+    <text x="48" y="35.5" class="t-bold" font-size="14" fill="#FBF3EC">projects</text>
+    <text x="130.8" y="35.5" class="t-reg" font-size="13" fill="#A98F8B">featured repositories (4)</text>
+    
+  
+    <rect class="ph-sq rm-show" x="1132" y="27" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.00s" /><rect class="ph-sq rm-show" x="1146" y="27" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.08s" /><rect class="ph-sq rm-show" x="1160" y="27" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:0.16s" /><rect class="ph-sq rm-show" x="1174" y="27" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:0.24s" /><rect class="ph-sq rm-show" x="1188" y="27" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.32s" /><rect class="ph-sq rm-show" x="1202" y="27" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:0.40s" /><rect class="ph-sq rm-show" x="1216" y="27" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:0.48s" /><rect class="ph-sq rm-show" x="1230" y="27" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:0.56s" />
+  
+</svg>

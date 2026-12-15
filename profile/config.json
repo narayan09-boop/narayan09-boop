@@ -1,0 +1,117 @@
+{
+  "username": "narayan09-boop",
+  "shortName": "NARAYAN",
+  "role": "AI & ML Developer building intelligent agents & full-stack apps",
+  "location": "Jamshedpur, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building AI voice agents, Discord bots & full-stack AI apps",
+      "date": "today"
+    },
+    {
+      "message": "exploring emotion detection, RL & recommendation systems",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Mail-Mind GenAI email intelligence & Taskora",
+      "date": "last month"
+    },
+    {
+      "message": "init: AI & ML student, creative editor & builder",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Mail-Mind",
+      "url": "https://github.com/narayan09-boop/Mail-Mind",
+      "description": "GenAI email intelligence platform for smart triage, context extraction & workflow automation.",
+      "language": "TypeScript",
+      "tags": ["GenAI", "TypeScript", "LLM"]
+    },
+    {
+      "name": "Narrative-risk-ai",
+      "url": "https://github.com/narayan09-boop/Narrative-risk-ai",
+      "description": "AI-powered predictive loan risk platform with FastAPI backend, ETL pipelines & forecasting.",
+      "language": "Python",
+      "tags": ["FastAPI", "ML", "FinTech"]
+    },
+    {
+      "name": "Taskora",
+      "url": "https://github.com/narayan09-boop/Taskora",
+      "description": "Full-stack productivity platform with AI assistant, financial planning & automated summaries.",
+      "language": "TypeScript",
+      "tags": ["AI Assistant", "Stripe", "Full-Stack"]
+    },
+    {
+      "name": "project-omnix",
+      "url": "https://github.com/narayan09-boop/project-omnix",
+      "description": "Personal AI automation suite with voice control, emotion detection & persistent memory.",
+      "language": "Python",
+      "tags": ["Voice AI", "Automation", "Vision"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "label": "@narayan",
+      "url": "https://instagram.com",
+      "slug": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "label": "narayan09-boop",
+      "url": "https://github.com/narayan09-boop",
+      "slug": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "Narayan Kamal",
+      "url": "https://www.linkedin.com",
+      "slug": "linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "nk09092004",
+      "url": "mailto:nk09092004@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "tile": "#F5E9E0",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "tile": "#1D0F10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

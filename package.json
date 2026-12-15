@@ -1,0 +1,29 @@
+{
+  "name": "github-profile",
+  "version": "1.0.0",
+  "description": "Animated contribution-square GitHub profile README cards",
+  "main": "profile/render.mjs",
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narayan09-boop/narayan09-boop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/narayan09-boop/narayan09-boop/issues"
+  },
+  "homepage": "https://github.com/narayan09-boop/narayan09-boop#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

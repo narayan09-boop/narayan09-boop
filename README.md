@@ -1,136 +1,45 @@
-<h1 align="center"> <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=34&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=Hey+there+I%27m+Narayan;AI+%26+ML+Developer;Discord+Bot+Engineer;Creative+Editor;Building+Cool+Things+With+AI"/> </h1>
-
-<h3 align="center">
-  🚀 AI & ML Student | 🤖 Tech Builder | 🎬 Creative Developer
-</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=narayan09-boop&label=Profile+Views&color=8A2BE2&style=for-the-badge"/>
-
-  <img src="https://img.shields.io/github/followers/narayan09-boop?style=for-the-badge&color=8A2BE2"/>
-
-  <img src="https://img.shields.io/github/stars/narayan09-boop?affiliations=OWNER&style=for-the-badge&color=8A2BE2"/>
-</p>
-
----
-
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=180&section=header&text=Welcome%20To%20My%20Profile&fontSize=35&fontColor=ffffff&animation=fadeIn"/> </p>
-
-
-# 💫 About Me
-
-- 🤖 Building AI-powered Discord bots with automation & memory
-- 🧠 Exploring Emotion Detection & Recommendation Systems
-- 🎙️ Developing AI Voice Agents & Smart Assistants
-- 🎬 Passionate about editing, cinematography & storytelling
-- 🚀 Love creating futuristic tech products
-- 🏋️ Gym + 💻 Code + 🎵 Music
-
----
-
-# ⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,javascript,mysql,tensorflow,pytorch,opencv,nodejs,mongodb,git,github,vscode"/>
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=narayan09-boop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=narayan09-boop&theme=tokyonight&hide_border=true&background=0D1117"/>
-
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" /><img src="profile/cards/header-light.svg" alt="NARAYAN GitHub profile header" width="100%" /></picture>
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narayan09-boop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><img src="profile/cards/about-light.svg" alt="About git log" width="100%" /></picture>
 </p>
-
----
-
-# 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=narayan09-boop&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><img src="profile/cards/stack-light.svg" alt="Tech stack" width="100%" /></picture>
 </p>
-
----
-
-# 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=narayan09-boop&theme=tokyonight&no-frame=true&row=1&column=7"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" alt="GitHub stats" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" alt="Top languages" width="49%" /></picture>
 </p>
-
----
-
-
-
-# 🚀 Featured Projects
-
-## 📌 Taskora  
-Full-Stack Productivity Platform with task management, AI assistant, financial planning, Stripe integration & automated summaries.
-
-🔗 <a href="https://github.com/narayan09-boop/Taskora">View Project</a>
-
-<br>
-
-## 📊 NarrativeRisk  
-AI-powered predictive loan risk platform with FastAPI backend, ETL pipelines & financial forecasting.
-
-🔗 <a href="https://github.com/narayan09-boop/Narrative-risk-ai">View Project</a>
-
-<br>
-
-## 🤖 Project Omnix  
-Personal AI automation suite featuring voice control, emotion detection, persistent memory & system automation.
-
-🔗 <a href="https://github.com/narayan09-boop/project-omnix">View Project</a>
-
-<br>
-
-
-
-
-# 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/narayan09-boop/narayan09-boop/output/snake.svg"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="100%" /></picture>
 </p>
-
----
-
-# 🌐 Connect With Me
 
 <p align="center">
-
-<a href="mailto:nk09092004@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/narayan09-boop">
-  <img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com">
-  <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg" /><img src="profile/cards/projects-header-light.svg" alt="Featured projects" width="100%" /></picture>
 </p>
-
----
-
-<h3 align="center">
-
-✨ Code. Create. Conquer. ✨
-
-</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+  <a href="https://github.com/narayan09-boop/Mail-Mind"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><img src="profile/cards/project-1-light.svg" alt="Mail-Mind repository card" width="49%" /></picture></a>
+  <a href="https://github.com/narayan09-boop/Narrative-risk-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><img src="profile/cards/project-2-light.svg" alt="Narrative-risk-ai repository card" width="49%" /></picture></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/narayan09-boop/Taskora"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><img src="profile/cards/project-3-light.svg" alt="Taskora repository card" width="49%" /></picture></a>
+  <a href="https://github.com/narayan09-boop/project-omnix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><img src="profile/cards/project-4-light.svg" alt="project-omnix repository card" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><img src="profile/cards/link-1-light.svg" alt="Instagram link" width="23%" /></picture></a>
+  <a href="https://github.com/narayan09-boop"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><img src="profile/cards/link-2-light.svg" alt="GitHub link" width="23%" /></picture></a>
+  <a href="https://www.linkedin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><img src="profile/cards/link-3-light.svg" alt="LinkedIn link" width="23%" /></picture></a>
+  <a href="mailto:nk09092004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><img src="profile/cards/link-4-light.svg" alt="Email link" width="23%" /></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" /><img src="profile/cards/footer-light.svg" alt="Git push footer" width="100%" /></picture>
+</p>
