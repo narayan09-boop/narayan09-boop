@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://instagram.com](https://www.instagram.com/nrayn.pvt/)"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><img src="profile/cards/link-1-light.svg" alt="Instagram link" width="23%" /></picture></a>
+  <a href="https://www.instagram.com/nrayn.pvt/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><img src="profile/cards/link-1-light.svg" alt="Instagram link" width="23%" /></picture></a>
   <a href="https://github.com/narayan09-boop"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><img src="profile/cards/link-2-light.svg" alt="GitHub link" width="23%" /></picture></a>
   <a href="https://www.linkedin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><img src="profile/cards/link-3-light.svg" alt="LinkedIn link" width="23%" /></picture></a>
   <a href="mailto:nk09092004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><img src="profile/cards/link-4-light.svg" alt="Email link" width="23%" /></picture></a>
